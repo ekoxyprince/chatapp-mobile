@@ -1,0 +1,77 @@
+export default [
+  {
+    name: "Adekola Hilary",
+    isOnline: false,
+    postedStatus: false,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReILAK2tsIF4CoKHHrXTH2WCbyN5rV4HLWcg&s",
+    text: "Hello Boss how far the money nau",
+    status: "Last seen yesterday.",
+    lastChat: "Help me call Favour i forget my key",
+    unreadCount: 2,
+    lastChatPeriod: "Today",
+    phone: "+234901234567",
+  },
+  {
+    name: "Akor Micheal",
+    isOnline: true,
+    postedStatus: false,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNYTLwlyGaktfqzBPEVonG0sVQgPXljyHlDw&s",
+    text: "Hello Boss how far the money nau",
+    lastChat: "Have you finished ?",
+    unreadCount: 1,
+    status: "Online.",
+    lastChatPeriod: "10:26 AM",
+    phone: "+234901234567",
+  },
+  {
+    name: "Victory Okeke",
+    isOnline: false,
+    postedStatus: true,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMdLebRlxF5DwnDW-NiUQQvo5l6t5YZwV-9w&s",
+    text: "Hello Boss how far the money nau",
+    lastChat: "Check out that repo you should see the implementation",
+    unreadCount: 0,
+    status: "Last seen 30 minutes ago.",
+    lastChatPeriod: "Yesterday",
+    phone: "+234901234567",
+  },
+  {
+    name: "Ohaji Blaise",
+    isOnline: true,
+    postedStatus: false,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYdF8z-z8CLDtgclK4Gw-gUMV2v3-aLH8g1Q&s",
+    text: "Hello Boss how far the money nau",
+    lastChat: "Hello Boss how far the money nau",
+    unreadCount: 4,
+    status: "Online.",
+    phone: "+234901234567",
+  },
+  {
+    name: "Ezeoke Rozee",
+    isOnline: true,
+    postedStatus: false,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo-LZDRAYCAyC-Pd1h6bqPUxar125C-s__VQ&s",
+    text: "Hello Boss how far the money nau",
+    lastChat: "Hello Boss how far the money nau",
+    unreadCount: 4,
+    status: "Online.",
+    phone: "+234901234567",
+  },
+  {
+    name: "Adigwe Nathaniel",
+    isOnline: false,
+    postedStatus: true,
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToonwNT4zbwCyq-k-qAzXexPn6URz3gT4BxQ&s",
+    text: "Hello Boss how far the money nau",
+    lastChat: "Hello Boss how far the money nau",
+    unreadCount: 4,
+    status: "Last seen 5 seconds ago.",
+    phone: "+234901234567",
+  },
+];

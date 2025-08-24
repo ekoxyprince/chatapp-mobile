@@ -1,0 +1,16 @@
+export default {
+  primaryColor: "#002DE3",
+  white: "#ffffff",
+  lightGray: "#F7F7FC",
+  lighterGray: "#EDEDED",
+  shadowColor: "#cccccc",
+  lightBg: "#efefef",
+  nativeLightBg: "#f4f3f3",
+  activeColor: "#2CC069",
+  statusColor: "green",
+  statTextColor: "#ADB5BD",
+  darkerShadowColor: "#ADB5BD",
+  colorInfo: "#D2D5F9",
+  errorColor: "red",
+  primaryTransparent: "#00f1",
+};
